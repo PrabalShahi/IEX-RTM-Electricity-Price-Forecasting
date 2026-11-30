@@ -386,8 +386,6 @@ with st.sidebar:
     st.caption("7,308 hourly observations")
     st.caption("6 regression algorithms")
     st.caption("24-hour price forecast")
-    st.divider()
-    st.caption("Historical academic project outputs")
 
 
 # ----------------------- Overview ----------------------------

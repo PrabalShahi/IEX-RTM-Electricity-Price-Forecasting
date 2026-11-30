@@ -1,4 +1,4 @@
-# IEX RTM Electricity Price Forecasting Dashboard
+# IEX RTM Electricity Price Forecasting
 
 A public Streamlit dashboard for the academic IEX Real-Time Market (RTM) electricity price forecasting project.
 

@@ -1,23 +1,18 @@
 # IEX RTM Electricity Price Forecasting Dashboard
 
-A Streamlit dashboard for exploring the IEX Real-Time Market hourly dataset, comparing six machine-learning regression models, and viewing the saved 24-hour MCP forecast.
+A public Streamlit dashboard for the academic IEX Real-Time Market (RTM) electricity price forecasting project.
 
-## Dashboard pages
+## Pages
 - Overview
-- Market trends
-- Model comparison (validation and test)
-- 24-hour forecast
-- Explore your data (optional Excel upload)
-- About the project
+- Market Trends
+- Model Comparison
+- 24-Hour Forecast
+- About Project
 
-## Deploy publicly with Streamlit Community Cloud
-1. Open https://share.streamlit.io/ and sign in with GitHub.
-2. Select Create app.
-3. Repository: PrabalShahi/Renewable-Power-Trading-and-Solar-Generation-Forecasting
-4. Branch: main
-5. Main file path: app.py
-6. Click Deploy.
-7. Share the generated .streamlit.app URL.
+## Deploy with Streamlit Community Cloud
+- Repository: `PrabalShahi/Renewable-Power-Trading-and-Solar-Generation-Forecasting`
+- Branch: `main`
+- Main file: `app.py`
 
 ## Run locally
 ```bash
@@ -25,14 +20,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Data and privacy
-The dashboard repository includes compact monthly/hourly summaries, model comparison CSVs and the saved forecast. The underlying consolidated Excel workbook is not committed to this public repository. Visitors can upload a workbook in the Explore Your Data page for local session analysis.
-
-## Important
-- Model results and the forecast are fixed project outputs supplied with the project.
-- Uploading a workbook updates the data exploration page only; it does not retrain the models.
-- The forecast is historical project output, not a live IEX feed.
-- Use the validation set for model selection and reserve the test set for independent evaluation.
-
-## Models
-Linear Regression, Multiple Linear Regression, KNN Regression, Support Vector Regression, Decision Tree Regression and Random Forest Regression.
+## Notes
+- The six-model comparison and saved 24-hour forecast are historical project outputs.
+- The dashboard is not connected to a live IEX data feed.
+- The consolidated Excel workbook is not stored in this public repository.
+- The dashboard is styled with a dark theme using Streamlit's theme configuration.
